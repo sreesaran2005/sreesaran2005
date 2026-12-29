@@ -4,8 +4,12 @@
 
 <p align="center">
   <a href="https://github.com/sreesaran2005">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&multiline=false&width=620&height=42&lines=Hi%20there!%20I'm%20Sreesaran%20E.%20%F0%9F%91%8B;Final-Year%20ECE%20Student%20%40%20SKCT%20%F0%9F%8E%93;FPGA%20Verification%20%26%20Verilog%20HDL%20Enthusiast%20%E2%9A%A1;Embedded%20Systems%2C%20ESP32%20%26%20LoRa%20Builder%20%F0%9F%94%8C;Preparing%20for%20Chip%20Design%20Verification%20Roles%20%F0%9F%9A%80" width="100%" style="max-width: 620px;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&multiline=false&width=640&height=42&lines=Hi%20there!%20I'm%20Sreesaran%20E.%20%F0%9F%91%8B;Final-Year%20ECE%20Student%20%40%20SKCT%20%F0%9F%8E%93;FPGA%20Verification%20%26%20Embedded%20Systems%20%E2%9A%A1;Software%20%26%20Web%20Development%20(Java%2C%20SQL%2C%20Web)%20%F0%9F%92%BB;Open%20to%20Hardware%20%26%20Software%20Opportunities%20%F0%9F%9A%80" width="100%" style="max-width: 640px;" alt="Typing SVG" />
   </a>
+</p>
+
+<p align="center">
+  <b>Final-Year ECE Student @ SKCT | FPGA Verification &amp; Embedded Systems (Verilog HDL, Vivado, ESP32, LoRa) | Software &amp; Web Development (Java, SQL, HTML/CSS/JS) | Open to Hardware &amp; Software Opportunities</b>
 </p>
 
 <p align="center">
@@ -36,18 +40,18 @@
 
 <p align="center">
   Hey! I'm <b>Sreesaran E.</b>, a final-year <b>B.E. Electronics &amp; Communication Engineering</b> student at <b>Sri Krishna College of Technology</b>, Coimbatore, Tamil Nadu (2023–2027).<br />
-  I build embedded systems, test FPGA designs with Verilog HDL and self-checking testbenches, explore real-time video processing, and create responsive web applications — preparing for a career in <b>chip design verification</b>.
+  I work across both <b>hardware</b> (FPGA verification with Verilog HDL, Vivado/XSim, ESP32, LoRa) and <b>software</b> (Java, SQL, HTML/CSS/JavaScript, responsive web design, and real-time video processing) — open to <b>hardware and software opportunities</b>.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open_to_Work-111111?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/Degree-B.E._ECE_(2023--2027)-DC2626?style=flat-square" alt="Degree" />
-  <img src="https://img.shields.io/badge/Focus-Chip_Design_Verification-111111?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Focus-Hardware_%26_Software-111111?style=flat-square" alt="Focus" />
 </p>
 
 <p align="center">
-  <b>💬 Let's Discuss:</b> Verilog HDL, AMD Vivado 2025.1, XSim, Self-Checking Testbenches, Digital Electronics, ESP32, LoRa &amp; Web Development.<br />
-  <b>⚡ Career Goal:</b> <i>"Developing testbenches, running simulations, and debugging digital circuits in chip design verification roles."</i>
+  <b>💬 Let's Discuss:</b> Verilog HDL, AMD Vivado 2025.1, XSim, Self-Checking Testbenches, Digital Electronics, ESP32, LoRa, Java, SQL &amp; Web Development.<br />
+  <b>⚡ Career Goal:</b> <i>"Open to entry-level opportunities and internships across both hardware (FPGA verification &amp; embedded systems) and software development."</i>
 </p>
 
 <table width="100%" border="0" align="center">
@@ -68,7 +72,7 @@
     </td>
     <td width="50%" align="center" style="padding: 14px;">
       <h4>🤝 Collaboration</h4>
-      <p><b>Hardware, Embedded &amp; Web</b><br /><sub>Open to internships &amp; verification roles</sub></p>
+      <p><b>Hardware, Embedded &amp; Software</b><br /><sub>Open to hardware &amp; software opportunities</sub></p>
     </td>
   </tr>
 </table>
@@ -229,7 +233,7 @@
 
 <h2 align="center">📬 Let's Connect &amp; Collaborate</h2>
 
-<p align="center"><i>Open to chip design verification roles, embedded systems discussions, and collaborative engineering projects — feel free to reach out!</i></p>
+<p align="center"><i>Open to hardware &amp; software opportunities, embedded systems discussions, and collaborative engineering projects — feel free to reach out!</i></p>
 
 <table border="0" align="center">
   <tr>
