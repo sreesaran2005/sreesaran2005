@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sreesaran" target="_blank">
+  <a href="https://www.linkedin.com/in/sreesaran-e-b999a8351/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" />
   </a>
   <a href="mailto:sreesaran2625@gmail.com">
@@ -238,7 +238,7 @@
 <table border="0" align="center">
   <tr>
     <td align="center" width="220" style="padding: 16px;">
-      <a href="https://www.linkedin.com/in/sreesaran" target="_blank">
+      <a href="https://www.linkedin.com/in/sreesaran-e-b999a8351/" target="_blank">
         <img src="https://skillicons.dev/icons?i=linkedin" width="60" height="60" alt="LinkedIn" />
         <br /><br />
         <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" />
@@ -253,7 +253,7 @@
         <img src="https://img.shields.io/badge/Email-Contact_Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
       </a>
       <br />
-      <sub><b>Direct Collaboration</b></sub>
+      <sub><b>sreesaran2625@gmail.com</b></sub>
     </td>
   </tr>
 </table>
