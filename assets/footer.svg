@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Footer banner">
+  <defs>
+    <linearGradient id="fgrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="50%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="fgrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#dc2626" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#991b1b" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0,45 Q300,95 600,45 T1200,45 L1200,120 L0,120 Z" fill="url(#fgrad1)" opacity="0.7"/>
+  <path d="M0,65 Q300,25 600,65 T1200,65 L1200,120 L0,120 Z" fill="url(#fgrad2)"/>
+  <path d="M0,82 Q300,115 600,82 T1200,82 L1200,120 L0,120 Z" fill="#0a0a0a" opacity="0.85"/>
+
+  <text x="600" y="103" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="13" letter-spacing="2" fill="#f3f4f6">SREESARAN E.  •  COIMBATORE, TAMIL NADU  •  THANKS FOR VISITING</text>
+</svg>
